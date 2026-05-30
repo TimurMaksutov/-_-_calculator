@@ -1,4 +1,4 @@
-gitHub = "https://github.com/ваш_логин/ваш_репозиторий"
+gitHub = "https://github.com/TimurMaksutov/-_-_calculator.git"
 
 def get_number(prompt):
     while True:
